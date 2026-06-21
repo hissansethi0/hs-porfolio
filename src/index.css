@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #1DA1F2;
+  --color-brand-secondary: #0D1117;
+  --color-brand-accent: #58A6FF;
+  --color-brand-bg: #050505;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar for Luxury Aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b1f28;
+  border-radius: 9999px;
+  border: 2px solid #050505;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1DA1F2;
+}
+
+/* Selection Highlight */
+::selection {
+  background-color: rgba(29, 161, 242, 0.25);
+  color: #ffffff;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(13, 17, 23, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-heavy {
+  background: rgba(10, 10, 12, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Soft Radial Backglow GLOWS */
+.glow-primary {
+  box-shadow: 0 0 50px 10px rgba(29, 161, 242, 0.15);
+}
+
+.glow-accent {
+  box-shadow: 0 0 50px 10px rgba(88, 166, 255, 0.15);
+}
+
+/* Custom Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Smooth gradient button overlay */
+.btn-luxury-gradient {
+  background: linear-gradient(135deg, #1DA1F2 0%, #0077b6 100%);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-luxury-gradient:hover {
+  box-shadow: 0 0 25px 0 rgba(29, 161, 242, 0.45);
+  transform: translateY(-2px);
+}
+
+/* Floating animation code blocks */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-luxury-float {
+  animation: float 6s ease-in-out infinite;
+}
